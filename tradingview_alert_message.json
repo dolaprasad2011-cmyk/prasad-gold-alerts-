@@ -1,0 +1,7 @@
+{
+  "token": "REPLACE_WITH_YOUR_WEBHOOK_TOKEN",
+  "signal": "BUY",
+  "symbol": "{{ticker}}",
+  "price": "{{close}}",
+  "timeframe": "{{interval}}"
+}
