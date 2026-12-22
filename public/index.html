@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Prasad Gold Alerts</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="mark">PG</div>
+      <div><h1>Prasad Gold Alerts</h1><p>TradingView signal notifications</p></div>
+      <span class="live">ALERTS</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">GOLD · XAUUSD · 5 MIN</p>
+      <h2>BUY &amp; SELL alerts</h2>
+      <p>Get a phone notification when your TradingView alert reaches this app.</p>
+      <button id="enableBtn">Enable app notifications</button>
+      <p id="status" class="status">Notification permission not enabled.</p>
+    </section>
+
+    <section class="grid">
+      <article class="tile"><span>Last signal</span><strong id="signal">Waiting</strong></article>
+      <article class="tile"><span>Entry price</span><strong id="price">—</strong></article>
+      <article class="tile"><span>Timeframe</span><strong>5m</strong></article>
+      <article class="tile"><span>Connection</span><strong id="connection">Checking…</strong></article>
+    </section>
+
+    <section class="panel">
+      <h3>Recent alerts</h3>
+      <div id="history" class="history"><p class="muted">No alerts received yet.</p></div>
+    </section>
+
+    <section class="panel note">
+      <h3>Important</h3>
+      <p>This app displays notifications sent by your own TradingView alert through a secure webhook server. Keep the server online and use HTTPS. Notifications are not trading instructions and do not guarantee profit.</p>
+      <button class="secondary" id="testBtn">Send test notification</button>
+    </section>
+    <footer>Prasad Gold Alerts · Prototype</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
